@@ -102,7 +102,7 @@ gets the same questions whichever tool you use.
 
 > All K11 QA tools keep their settings, baselines and reports in `.qa-mcp/`. [What each file is for, and what to commit](https://github.com/K11-Software-Solutions/k11techlab-release-gate-mcp/blob/main/docs/qa-mcp-folder.md).
 >
-> 📖 The free K11 QA manual, *Release Readiness Agent: Shipping with Evidence*, covers this in [Chapter 6: Web UI tests: Selenium QA](https://k11-software-solutions.github.io/k11techlab-qa-manual/part2/06-selenium/).
+> 📖 The free K11 QA manual, *Release Readiness Agent: Shipping with Evidence*, covers this in [Chapter 6: Web UI tests: Selenium QA](https://k11-software-solutions.github.io/k11techlab-release-readiness-book/part2/06-selenium/).
 
 1. **Baseline.** While tests pass, `capture_baseline` records each element's fingerprint: role, accessible name, test id, id, `name`, type, label, placeholder, classes, text and href.
 2. **Detect.** For pytest, a small plugin notes the last locator Selenium could not find (including inside `WebDriverWait`) and the page the browser was on. For Java, the locator comes from Selenium's own exception text in the JUnit XML reports, and the stack trace shows which Page Object or test asked for it.
