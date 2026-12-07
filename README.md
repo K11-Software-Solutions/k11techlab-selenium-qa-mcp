@@ -13,6 +13,7 @@ Most Selenium suites break the same way: someone renames an id, and dozens of `f
 - **Healing in CI.** `heal-ci` applies only confident fixes, edits your tests *and Page Objects* (including `@FindBy` annotations), re-runs them, reverts anything that still fails, and opens a pull request whose description is the audit report.
 
 Works with **Claude Code** (as a plugin with `/story-to-test` and `/heal-tests`), **Claude Desktop**, and any MCP client. On [PyPI](https://pypi.org/project/k11-selenium-qa-mcp/) and in the official [MCP Registry](https://registry.modelcontextprotocol.io) as `io.github.K11-Software-Solutions/selenium-qa`. The server runs on Python 3.10+; your tests can be **Python (pytest)** or **Java (JUnit 5 / TestNG, Maven or Gradle)**, Selenium 4.
+[![K11techlab Selenium Qa Mcp on AI Agents Listing](https://aiagentslisting.com/k11techlab-selenium-qa-mcp/badge.svg?claim=421f68879202f077a18a5424dfa8f27e)](https://aiagentslisting.com/mcp/k11techlab-selenium-qa-mcp)
 
 ---
 
